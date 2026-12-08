@@ -1,0 +1,9 @@
+[tack]
+recomposable = true
+
+[shorturls]
+gh = "github:{path}"
+
+[inputs]
+[inputs.nixpkgs]
+url = "gh:NixOS/nixpkgs/nixos-unstable"
