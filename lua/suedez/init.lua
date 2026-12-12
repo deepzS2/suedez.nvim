@@ -164,6 +164,10 @@ local function apply_highlights(p, config)
 		["@markup.raw"] = { fg = p.fg_mid },
 		["@markup.link"] = { fg = p.accent },
 		["@markup.link.url"] = { fg = p.fg_mid, underline = true },
+
+		-- mini
+		MiniPickMatchCurrent = { bg = p.bg_mid2 },
+		MiniStatuslineFilename = { bg = p.bg_mid2, fg = p.fg_mid },
 	}
 
 	-- link tree-sitter and lsp tokens to their traditional groups
